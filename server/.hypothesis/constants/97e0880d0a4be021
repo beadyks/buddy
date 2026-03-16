@@ -1,0 +1,4 @@
+# file: /home/beady/Documents/Buddy-kiro/server/main.py
+# hypothesis_version: 6.151.9
+
+[200, 404, 422, 503, '/api/chat', '/api/document', '/api/stt', '/api/tts', '1.0.0', 'Session not found', 'User not found', 'application/json', 'document_id', 'documents', 'extracted_text', 'fallback', 'ok', 'personality', 'startup', 'status', 'transcript', '{"fallback": true}']

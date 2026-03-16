@@ -1,0 +1,4 @@
+# file: /home/beady/Documents/Buddy-kiro/server/database.py
+# hypothesis_version: 6.151.9
+
+['DB_PATH', 'robot.db']

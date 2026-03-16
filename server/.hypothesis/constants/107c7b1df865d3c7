@@ -1,0 +1,4 @@
+# file: /home/beady/Documents/Buddy-kiro/server/tts.py
+# hypothesis_version: 6.151.9
+
+['--model', '--output-raw', 'PIPER_BIN', 'PIPER_VOICES_DIR', 'en_US-lessac-medium', 'piper', 'replace', 'utf-8', 'voices']

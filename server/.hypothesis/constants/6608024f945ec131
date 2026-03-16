@@ -1,0 +1,4 @@
+# file: /home/beady/Documents/Buddy-kiro/server/llm.py
+# hypothesis_version: 6.151.9
+
+['OLLAMA_MODEL', 'assistant', 'content', 'friend', 'girlfriend', 'hr', 'llama3.2:3b', 'message', 'messages', 'role', 'system', 'tutor', 'user']

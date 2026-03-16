@@ -1,0 +1,4 @@
+# file: /home/beady/Documents/Buddy-kiro/server/stt.py
+# hypothesis_version: 6.151.9
+
+[b'RIFF', b'WAVE', b'data', b'fmt ', 128, 500, 16000, '--output-txt', '-f', '-m', '-otxt', './whisper-cpp/main', '.txt', '.wav', '<4sI4s4sIHHIIHH4sI', '<h', 'WHISPER_BIN', 'WHISPER_MODEL', 'r', 'utf-8']

@@ -1,0 +1,4 @@
+# file: /home/beady/Documents/Buddy-kiro/server/document_parser.py
+# hypothesis_version: 6.151.9
+
+['.doc', '.docx', '.pdf', '.txt', 'Accept', 'TIKA_URL', 'text/plain']
